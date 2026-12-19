@@ -1,6 +1,6 @@
 ---
 name: sigmaos-elasticsearch-maintenance
-description: Maintain SigmaOS-elasticsearch (sigmaos): Elasticsearch/OpenSearch service manager.
+description: "Maintain SigmaOS-elasticsearch (sigmaos): Elasticsearch/OpenSearch service manager."
 ---
 
 # SigmaOS-elasticsearch Maintenance & Parity Skill
