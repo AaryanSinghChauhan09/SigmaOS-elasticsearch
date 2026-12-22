@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  elasticsearch_service
+- Provides:  `elasticsearch_service`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
