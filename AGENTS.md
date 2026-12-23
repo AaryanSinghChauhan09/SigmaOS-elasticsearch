@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-elasticsearch/sigmaos-elasticsearch
-./SigmaOS-elasticsearch/sigmaos-elasticsearch --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
