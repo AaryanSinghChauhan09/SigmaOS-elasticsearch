@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-elasticsearch (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-elasticsearch (sigmaos, Shell).
 ---
 
 # SigmaOS-elasticsearch — Debian & Linux Mint Parity Skill
